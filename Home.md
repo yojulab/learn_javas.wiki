@@ -24,9 +24,11 @@ project_home> java Main.class
 ## Intermediate Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
-|Data Class | -- |[Arrays](https://www.w3schools.com/java/java_arrays.asp)|
-|OOP| Object-Oriented Programming |[OOP ~Interface](https://www.w3schools.com/java/java_oop.asp)|
+|**Data Class** | -- |[Arrays](https://www.w3schools.com/java/java_arrays.asp)|
+|**OOP**| Object-Oriented Programming |[OOP ~Interface](https://www.w3schools.com/java/java_oop.asp)|
 ## Advanced Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
 |File Handling| creating, reading, updating, and deleting files |[Files ~ ](https://www.w3schools.com/java/java_files.asp)|
+|**Exception** | -- |--|
+|쓰레드 | -- |--|
