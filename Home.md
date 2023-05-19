@@ -1,2 +1,33 @@
+- 
 - Official Refer : https://docs.oracle.com/en/java/
 - Learn Refer : https://www.w3schools.com/java/, https://www.tutorialspoint.com/java/index.htm
+### Java Platform 
+- Java SE(Standard Edition) : [Doc version 20](https://docs.oracle.com/en/java/javase/20/), [API version 20](https://docs.oracle.com/en/java/javase/20/docs/api/index.html)
+- Java EE(Enterprise Edition) : [Doc version 7](https://docs.oracle.com/javaee/7/index.html), [API version 7](https://docs.oracle.com/javaee/7/api/toc.htm)
+- Java Embedded
+
+### Quick start
+project_home> Main.java 생성
+```
+public class Main {
+  public static void main(String[] args) {
+    System.out.println("Hello World");
+  }
+}
+```
+project_home> java Main.class
+## Beginner Function
+|분류 | 설명 | 비고|
+|-- | -- |--|
+|Syntax| java basic syntax |[Output / Print ~ Break and Continue](https://www.w3schools.com/java/java_output.asp)|
+|Methods|  block of code which only runs when it is called |[Java Methods ~](https://www.w3schools.com/java/java_methods.asp)|
+
+## Intermediate Function
+|분류 | 설명 | 비고|
+|-- | -- |--|
+|Data Class | -- |[Arrays](https://www.w3schools.com/java/java_arrays.asp)|
+|OOP| Object-Oriented Programming |[OOP ~Interface](https://www.w3schools.com/java/java_oop.asp)|
+## Advanced Function
+|분류 | 설명 | 비고|
+|-- | -- |--|
+|File Handling| creating, reading, updating, and deleting files |[Files ~ ](https://www.w3schools.com/java/java_files.asp)|
