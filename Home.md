@@ -26,9 +26,11 @@ project_home> java Main.class
 |-- | -- |--|
 |**Data Class** | -- |[Arrays](https://www.w3schools.com/java/java_arrays.asp), [Java Date~Java Wrapper Classes](https://www.w3schools.com/java/java_date.asp)|
 |**OOP**| Object-Oriented Programming |[OOP ~Interface](https://www.w3schools.com/java/java_oop.asp)|
+|Java RegEx| -- |[Java Regular Expressions](https://www.w3schools.com/java/java_regex.asp)|
+|Java Lambda| -- |[Java Lambda Expressions](https://www.w3schools.com/java/java_lambda.asp)|
 ## Advanced Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
-|**Exception** | When an error occurs, process something |[Java Exceptions~](https://www.w3schools.com/java/java_try_catch.asp)|
+|**Exception** | When an error occurs, process something |[Java Exceptions](https://www.w3schools.com/java/java_try_catch.asp), [Java Threads](https://www.w3schools.com/java/java_threads.asp)|
 |File Handling| creating, reading, updating, and deleting files |[Files ~ ](https://www.w3schools.com/java/java_files.asp)|
 |쓰레드 | -- |--|
