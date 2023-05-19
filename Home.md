@@ -18,17 +18,17 @@ project_home> java Main.class
 ## Beginner Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
-|Syntax| java basic syntax |[Output / Print ~ Break and Continue](https://www.w3schools.com/java/java_output.asp)|
+|Syntax| java basic syntax |[Scanner](https://www.w3schools.com/java/java_user_input.asp), [Output / Print ~ Break and Continue](https://www.w3schools.com/java/java_output.asp)|
 |Methods|  block of code which only runs when it is called |[Java Methods ~](https://www.w3schools.com/java/java_methods.asp)|
 
 ## Intermediate Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
-|**Data Class** | -- |[Arrays](https://www.w3schools.com/java/java_arrays.asp)|
+|**Data Class** | -- |[Arrays](https://www.w3schools.com/java/java_arrays.asp), [Java Date~Java Wrapper Classes](https://www.w3schools.com/java/java_date.asp)|
 |**OOP**| Object-Oriented Programming |[OOP ~Interface](https://www.w3schools.com/java/java_oop.asp)|
 ## Advanced Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
+|**Exception** | When an error occurs, process something |[Java Exceptions~](https://www.w3schools.com/java/java_try_catch.asp)|
 |File Handling| creating, reading, updating, and deleting files |[Files ~ ](https://www.w3schools.com/java/java_files.asp)|
-|**Exception** | -- |--|
 |쓰레드 | -- |--|
