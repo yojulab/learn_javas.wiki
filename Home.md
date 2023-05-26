@@ -33,4 +33,4 @@ project_home> java Main.class
 |-- | -- |--|
 |**Exception** | When an error occurs, process something |[Java Exceptions](https://www.w3schools.com/java/java_try_catch.asp), [Java Threads](https://www.w3schools.com/java/java_threads.asp)|
 |File Handling| creating, reading, updating, and deleting files |[Files ~ ](https://www.w3schools.com/java/java_files.asp)|
-|쓰레드 | -- |--|
+| Thread | -- |--|
