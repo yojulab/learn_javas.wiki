@@ -18,13 +18,13 @@ project_home> java Main.class
 ## Beginner Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
-|Syntax| java basic syntax |[Scanner](https://www.w3schools.com/java/java_user_input.asp), [Output / Print ~ Break and Continue](https://www.w3schools.com/java/java_output.asp)|
+|Syntax| java basic syntax |[Output / Print ~ Break and Continue](https://www.w3schools.com/java/java_output.asp), [Scanner](https://www.w3schools.com/java/java_user_input.asp), [Arrays](https://www.w3schools.com/java/java_arrays.asp)|
 |Methods|  block of code which only runs when it is called |My wiki, [Java Methods ~](https://www.w3schools.com/java/java_methods.asp)|
 
 ## Intermediate Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
-|**Data Class** | -- |[Arrays](https://www.w3schools.com/java/java_arrays.asp), [Java Date~Java Wrapper Classes](https://www.w3schools.com/java/java_date.asp)|
+|**Data Class** | -- |[Java Date~Java Wrapper Classes](https://www.w3schools.com/java/java_date.asp)|
 |**OOP**| Object-Oriented Programming |My wiki, [OOP ~Interface](https://www.w3schools.com/java/java_oop.asp)|
 |Java RegEx| -- |[Java Regular Expressions](https://www.w3schools.com/java/java_regex.asp)|
 |Java Lambda| -- |[Java Lambda Expressions](https://www.w3schools.com/java/java_lambda.asp)|
