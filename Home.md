@@ -19,13 +19,13 @@ project_home> java Main.class
 |분류 | 설명 | 비고|
 |-- | -- |--|
 |Syntax| java basic syntax |[Scanner](https://www.w3schools.com/java/java_user_input.asp), [Output / Print ~ Break and Continue](https://www.w3schools.com/java/java_output.asp)|
-|Methods|  block of code which only runs when it is called |[Java Methods ~](https://www.w3schools.com/java/java_methods.asp)|
+|Methods|  block of code which only runs when it is called |My wiki, [Java Methods ~](https://www.w3schools.com/java/java_methods.asp)|
 
 ## Intermediate Function
 |분류 | 설명 | 비고|
 |-- | -- |--|
 |**Data Class** | -- |[Arrays](https://www.w3schools.com/java/java_arrays.asp), [Java Date~Java Wrapper Classes](https://www.w3schools.com/java/java_date.asp)|
-|**OOP**| Object-Oriented Programming |[OOP ~Interface](https://www.w3schools.com/java/java_oop.asp)|
+|**OOP**| Object-Oriented Programming |My wiki, [OOP ~Interface](https://www.w3schools.com/java/java_oop.asp)|
 |Java RegEx| -- |[Java Regular Expressions](https://www.w3schools.com/java/java_regex.asp)|
 |Java Lambda| -- |[Java Lambda Expressions](https://www.w3schools.com/java/java_lambda.asp)|
 ## Advanced Function
